@@ -43,7 +43,7 @@ Configured Microsoft 365 Business Premium licence assignment through a security 
 ### 4. Dynamic Group Membership
 Configured attribute-based membership rules using the Department attribute.
 
-![Dynamic Membership Rule](screenshots/entra-id-dynamic-group-rule.png)
+<img src="entra-id-dynamic-group-rule.png" alt="Microsoft Entra ID Dynamic Group Membership Rule" width="450">
 
 ### 5. Bulk User Creation Using CSV
 
