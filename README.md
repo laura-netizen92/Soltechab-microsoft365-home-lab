@@ -61,5 +61,64 @@ Successfully performed bulk user provisioning in Microsoft Entra ID using a CSV-
 - Practised scalable user provisioning and account management.
 
 **Technologies:** Microsoft Entra ID, Microsoft 365, Excel, CSV.
-----
+
 <img src="csv-user-template.png.png" alt="Bulk User Creation CSV Template" width="450">
+
+### 9. Microsoft 365 Groups and Teams
+
+Practised collaboration and team creation within the SØLTech AB Microsoft 365 environment.
+
+**Tasks performed:**
+- Created a Microsoft 365 Group named SØL-Project-Team.
+- Created a Microsoft Teams team using the existing Microsoft 365 Group.
+- Verified the team and its General channel.
+
+**Technologies:** Microsoft 365, Microsoft Teams, Microsoft 365 Groups.
+
+<img src="m365-project-team.png" alt="SØLTech Microsoft 365 Project Team" width="450">
+
+### 10. External Guest Collaboration (B2B)
+
+Configured external collaboration by inviting a guest user to the SØLTech AB Microsoft Entra tenant.
+
+**Tasks performed:**
+- Invited an external consultant as a B2B guest user.
+- Verified the guest account in Microsoft Entra ID.
+- Confirmed that the invitation was accepted.
+- Verified that the guest account was enabled.
+
+**Technologies:** Microsoft Entra ID, Microsoft Entra B2B Collaboration.
+
+<img src="entra-id-b2b-guest.png" alt="Microsoft Entra ID B2B Guest User" width="450">
+
+### 11. Microsoft Entra ID Lifecycle Workflows
+
+Created and enabled lifecycle workflows to explore employee offboarding processes.
+
+**Workflows created:**
+- Offboard an employee.
+- Post-Offboarding of an employee.
+
+**Tasks performed:**
+- Created the two lifecycle workflows.
+- Enabled both workflows.
+- Explored lifecycle workflow configuration in Microsoft Entra ID.
+
+**Technologies:** Microsoft Entra ID, Lifecycle Workflows.
+
+<img src="entra-id-lifecycle-workflows.png" alt="Microsoft Entra ID Lifecycle Workflows Overview" width="450">
+
+### 12. Microsoft Loop Components in Teams
+
+Explored collaborative content creation using Microsoft Loop within Microsoft Teams.
+
+**Tasks performed:**
+- Opened the SØL-Project-Team General channel.
+- Added a Loop paragraph component.
+- Explored component access and collaboration settings.
+
+**Technologies:** Microsoft Teams, Microsoft Loop, Microsoft 365.
+
+<img src="m365-project-team-members.png" alt="SØLTech Microsoft Teams Membership" width="450">
+-----
+
