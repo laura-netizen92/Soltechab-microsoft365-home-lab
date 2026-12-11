@@ -28,7 +28,7 @@ The following screenshots demonstrate practical configurations completed in my M
 ### 1. User Management
 Created and configured 10 cloud-only user accounts.
 
-![Entra ID User Management](screenshots/entra-id-all-users.png)
+![Entra ID User Management](entra-id-all-users.png)
 
 ### 2. Security Group Management
 Created assigned and dynamic security groups and practised managing group membership.
