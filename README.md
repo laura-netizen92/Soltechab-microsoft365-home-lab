@@ -45,11 +45,21 @@ Configured attribute-based membership rules using the Department attribute.
 
 ![Dynamic Membership Rule](screenshots/entra-id-dynamic-group-rule.png)
 
----
+### 5. Bulk User Creation Using CSV
 
-## Future Exercises
+Successfully performed bulk user provisioning in Microsoft Entra ID using a CSV-based import.
 
-- Bulk user creation using CSV files
-- Further Microsoft Intune configuration
-- Endpoint management and device policies
+**Tasks performed:**
+- Prepared a CSV user import template in Excel.
+- Populated user account information and required attributes.
+- Organised users across multiple departments.
+- Imported multiple user accounts through the Microsoft Entra admin centre.
+- Verified the created accounts in the tenant.
+
+**Result:**
+- Expanded the SØLTech AB tenant from 10 to 55 users.
+- Practised scalable user provisioning and account management.
+
+**Technologies:** Microsoft Entra ID, Microsoft 365, Excel, CSV.
+----
 
