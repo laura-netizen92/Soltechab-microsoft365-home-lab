@@ -33,7 +33,7 @@ Created and configured 10 cloud-only user accounts.
 ### 2. Security Group Management
 Created assigned and dynamic security groups and practised managing group membership.
 
-![Security Groups](screenshots/entra-id-security-groups.png)
+<img src="entra-id-security-groups.png" alt="Entra ID Security Groups" width="450">
 
 ### 3. Group-Based Licence Assignment
 Configured Microsoft 365 Business Premium licence assignment through a security group.
