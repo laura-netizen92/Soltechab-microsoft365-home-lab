@@ -62,4 +62,4 @@ Successfully performed bulk user provisioning in Microsoft Entra ID using a CSV-
 
 **Technologies:** Microsoft Entra ID, Microsoft 365, Excel, CSV.
 ----
-![Bulk User Creation CSV Template](screenshots/bulk-user-creation/csv-user-template.png.png)
+![Bulk User Creation CSV Template](csv-user-template.png.png)
