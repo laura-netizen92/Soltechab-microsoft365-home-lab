@@ -75,7 +75,7 @@ Practised collaboration and team creation within the SØLTech AB Microsoft 365 e
 
 **Technologies:** Microsoft 365, Microsoft Teams, Microsoft 365 Groups.
 
-<img src="m365-project-team.png" alt="SØLTech Microsoft 365 Project Team" width="450">
+<img src="m365-project-team-group.png" alt="SØLTech Microsoft 365 Group Overview" width="450">
 
 ### 10. External Guest Collaboration (B2B)
 
