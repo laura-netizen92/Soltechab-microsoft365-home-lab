@@ -38,7 +38,7 @@ Created assigned and dynamic security groups and practised managing group member
 ### 3. Group-Based Licence Assignment
 Configured Microsoft 365 Business Premium licence assignment through a security group.
 
-![Group-Based Licensing](screenshots/entra-id-group-based-licensing.png)
+<img src="entra-id-group-based-licensing.png" alt="Microsoft 365 Group-Based Licensing" width="450">
 
 ### 4. Dynamic Group Membership
 Configured attribute-based membership rules using the Department attribute.
